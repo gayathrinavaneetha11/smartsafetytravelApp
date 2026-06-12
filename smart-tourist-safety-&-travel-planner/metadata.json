@@ -1,0 +1,6 @@
+{
+  "name": "Smart Tourist Safety & Travel Planner",
+  "description": "A modern and responsive web app featuring real-time safety monitoring, GPS tourist alerts, AI-driven trip itinerary creators, and instant support chat.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
