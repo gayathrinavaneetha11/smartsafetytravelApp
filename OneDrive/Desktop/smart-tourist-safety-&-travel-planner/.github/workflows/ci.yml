@@ -326,3 +326,5 @@ jobs:
           echo "| 🧪 Selenium E2E Tests (400 cases) | Completed |" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "📊 Check the **selenium-test-reports** artifact for the Excel report with detailed pass/fail breakdown." >> $GITHUB_STEP_SUMMARY
+ 
+ 
